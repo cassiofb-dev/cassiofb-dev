@@ -1,108 +1,32 @@
-# Hi, Cassio here! I'm a Brazilian fullstack dev.
-
-I'm a brazilian CS grad that loves everything about astronomy, math and programming!
-
-Checkout this [Nice music](https://www.youtube.com/watch?v=i6G6dmVJy74)!
-
-<br>
-
-## ⚙️ Skills and Tools:
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="30" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="30" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" height="30" alt="sass logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="30" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" height="30" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jquery/jquery-original.svg" height="30" alt="jquery logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" height="30" alt="angularjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gatsby/gatsby-original.svg" height="30" alt="gatsby logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="30" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg" height="30" alt="nestjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="30" alt="php logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" height="30" alt="laravel logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" height="30" alt="pytorch logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" height="30" alt="tensorflow logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="30" alt="fastapi logo"  />
-</div>
-
-<br>
-
-## 📫 Socials:
-
-<div align="left">
-  <a href="https://codepen.io/cassiofb-dev" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Codepen&logo=codepen&label=&color=000000&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="codepen logo"  />
-  </a>
-  <a href="https://matrix.to/#/@cassio:mozilla.org" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Matrix&logo=matrix&label=&color=000000&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="matrix logo"  />
-  </a>
-  <a href="contact@cassiofernando.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
-  </a>
-  <a href="https://www.linkedin.com/in/cassiofb-dev/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  </a>
-</div>
-
-<br>
-
-## 🤓 Stats:
-
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=cassiofb-dev&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=cassiofb-dev&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
+
+# Hi, Cássio here! 👋
+
+**Fullstack Software Developer** · **CS Grad** · **Rio de Janeiro, Brazil**
+
+[Website](https://cassiofernando.com) · [Blog](https://cassiofernando.com/blog) · [Terminal](https://term.cassiofernando.com/) · [CV (PDF)](https://cassiofernando.com/pdfs/cassio-fernando-cv.en.pdf) · [LinkedIn](https://www.linkedin.com/in/cassiofb-dev/) · [Matrix](https://matrix.to/#/@cassio:mozilla.org) · [CodePen](https://codepen.io/cassiofb-dev) · [Email](mailto:contact@cassiofernando.com)
+
 </div>
 
-###
+```text
+cassio@milkyway:~$ fastfetch
+──────────────────────────────────────────────────────
+role       Fullstack Developer @ ONErpm
+degree     B.S. in Computer Science (CEFET/RJ)
+thesis     AI for Photometric Redshift Estimation
+honors     4× Gold (Astronomy · OBA) · Math & Physics
+interests  Astronomy · Math · Linux · Clean Code
+languages  Portuguese · English
+motto      "Special cases aren't special enough
+            to break the rules."
+```
 
-<br clear="both">
+## 🎧 Soundtrack
 
-<img src="https://raw.githubusercontent.com/cassiofb-dev/cassiofb-dev/output/snake.svg" alt="Snake animation" />
+Check out this [![Nice music](https://img.shields.io/badge/Nice%20music-%E2%96%B6%20Play-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=i6G6dmVJy74) — *trust me, hit play.*
 
-###
-
-<div align="center">
-  <img src="https://profile-counter.glitch.me/cassiofb-dev/count.svg?"  />
-</div>
-
-###
-
-<!-- OLD -->
-
-<!-- ## Hello everyone, Cassio here!
-
-I'm a brazilian CS student that loves everything about astronomy, math and programming!
-
-[Nice music](https://www.youtube.com/watch?v=i6G6dmVJy74)!
-
-[Lyrics](https://www.python.org/dev/peps/pep-0020/):
+<details>
+<summary>📜 Lyrics</summary>
 
 > Beautiful is better than ugly.<br>
 > Explicit is better than implicit.<br>
@@ -111,7 +35,7 @@ I'm a brazilian CS student that loves everything about astronomy, math and progr
 > Flat is better than nested.<br>
 > Sparse is better than dense.<br>
 > Readability counts.<br>
-> Special cases aren't special enough to break the rules.<br>
+> **Special cases aren't special enough to break the rules.**<br>
 > Although practicality beats purity.<br>
 > Errors should never pass silently.<br>
 > Unless explicitly silenced.<br>
@@ -122,37 +46,41 @@ I'm a brazilian CS student that loves everything about astronomy, math and progr
 > Although never is often better than *right* now.<br>
 > If the implementation is hard to explain, it's a bad idea.<br>
 > If the implementation is easy to explain, it may be a good idea.<br>
-> Namespaces are one honking great idea -- let's do more of those!<br>
+> Namespaces are one honking great idea -- let's do more of those!
+>
+> — [PEP 20, The Zen of Python](https://peps.python.org/pep-0020/)
 
-## <a href="https://github.com/anuraghazra/github-readme-stats">Github Stats</a>
+</details>
 
-![Cassiofb-dev's github stats](https://github-readme-stats.vercel.app/api?username=cassiofb-dev&show_icons=true&theme=dracula&line_height=21)
-<img src="https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=cassiofb-dev&layout=compact&theme=dracula" />
+## 🚀 Experience & Background
 
-## Let's connect!
+- **Fullstack Developer @ ONErpm** *(Feb. 2023 – Present)* — Dockerizing backend and frontend systems, automating workflows with AI, refactoring and upgrading Laravel and Angular platforms, and optimizing complex SQL queries and large-scale reports.
+- **Fullstack & Frontend Developer @ Bluemoon** *(Jun. 2021 – Aug. 2022)* — Built CRM dashboards, form validators, scheduled CRON jobs, Python web crawlers, and Slack/WhatsApp integrations using NestJS, Angular, Prisma, TypeORM, Knex.js, MySQL, AWS, and Docker.
+- **Teaching Monitor @ CEFET/RJ** *(Aug. 2019 – Feb. 2021)* — Mentored undergrads in Computational Algorithms (`C`, `C++`, `Python`) and Discrete Mathematics (set theory, functions, graphs).
+- **B.S. in Computer Science @ CEFET/RJ** *(Aug. 2018 – Aug. 2025)* — Undergrad thesis: *Técnicas de Aprendizado de Máquina para Predição de Desvio Fotométrico* (AI for photometric redshift estimation).
+- **Olympiads & Writing** — 4× Gold in the Brazilian Astronomy Olympiad (OBA), Silver & Hon. Mention in Math (OBMEP), Silver in Physics (OBFEP), Bronze in the Elite Math Challenge, and writing about Linux & hardware at [cassiofernando.com](https://cassiofernando.com/blog).
 
-<a href="https://www.linkedin.com/in/cassiofb-dev/">
-  <img alt="Cássio Fernando" src="https://cdn.svgporn.com/logos/linkedin.svg" />
-</a>
+> 📄 Full timeline, honors, and certificates (FreeCodeCamp & Kaggle) are in my **[Curriculum Vitae (PDF)](https://cassiofernando.com/pdfs/cassio-fernando-cv.en.pdf)**.
 
-## Amazing art by supercatpeople#6483
+## ⚙️ Skills & Tools
 
-![amazing-art](https://i.imgur.com/BzEx7zS.png) -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=php,js,ts,py,java,cpp,c,latex,laravel,nestjs,express,django,fastapi,prisma,mysql,redis,angular,astro,react,nextjs,gatsby,html,css,sass,less,bootstrap,aws,docker,heroku,vercel,netlify,cloudflare&perline=16&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=php,js,ts,py,java,cpp,c,latex,laravel,nestjs,express,django,fastapi,prisma,mysql,redis,angular,astro,react,nextjs,gatsby,html,css,sass,less,bootstrap,aws,docker,heroku,vercel,netlify,cloudflare&perline=16&theme=light" />
+    <img src="https://skillicons.dev/icons?i=php,js,ts,py,java,cpp,c,latex,laravel,nestjs,express,django,fastapi,prisma,mysql,redis,angular,astro,react,nextjs,gatsby,html,css,sass,less,bootstrap,aws,docker,heroku,vercel,netlify,cloudflare&perline=16" alt="Tech Stack" />
+  </picture>
+</p>
 
-<!--
-### Hi there 👋
+| Area | Stack |
+| :--- | :--- |
+| **Programming** | `PHP` · `JavaScript` · `TypeScript` · `Python` · `Java` · `C++` · `C` · `LaTeX` |
+| **Backend & Data** | `Laravel` · `NestJS` · `Express` · `Django` · `FastAPI` · `Prisma` · `TypeORM` · `Knex.js` · `MySQL` · `Redshift` · `Redis` |
+| **Frontend & SSGs** | `Angular` · `Astro` · `React` · `Next.js` · `Gatsby` · `Hugo` · `Jekyll` · `HTML5` · `LESS` · `SCSS` · `CSS` · `Bootstrap` |
+| **DevOps & Cloud** | `AWS` · `Docker` · `Heroku` · `Vercel` · `Netlify` · `Cloudflare Pages` |
 
+---
 
-**cassiofb-dev/cassiofb-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <i>Always happy to chat about astronomy, math, Linux, or building cool things — reach out via <a href="mailto:contact@cassiofernando.com">email</a> or <a href="https://matrix.to/#/@cassio:mozilla.org">Matrix</a>!</i>
+</p>
