@@ -23,7 +23,7 @@ motto      "Special cases aren't special enough
 
 ## 🎧 Soundtrack
 
-Check out this [![Nice music](https://img.shields.io/badge/Nice%20music-%E2%96%B6%20Play-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=i6G6dmVJy74) — *trust me, hit play.*
+Check out this **[Nice music](https://www.youtube.com/watch?v=i6G6dmVJy74)** — *trust me, hit play.*
 
 <details>
 <summary>📜 Lyrics</summary>
@@ -66,9 +66,9 @@ Check out this [![Nice music](https://img.shields.io/badge/Nice%20music-%E2%96%B
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=php,js,ts,py,java,cpp,c,latex,laravel,nestjs,express,django,fastapi,prisma,mysql,redis,angular,astro,react,nextjs,gatsby,html,css,sass,less,bootstrap,aws,docker,heroku,vercel,netlify,cloudflare&perline=16&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=php,js,ts,py,java,cpp,c,latex,laravel,nestjs,express,django,fastapi,prisma,mysql,redis,angular,astro,react,nextjs,gatsby,html,css,sass,less,bootstrap,aws,docker,heroku,vercel,netlify,cloudflare&perline=16&theme=light" />
-    <img src="https://skillicons.dev/icons?i=php,js,ts,py,java,cpp,c,latex,laravel,nestjs,express,django,fastapi,prisma,mysql,redis,angular,astro,react,nextjs,gatsby,html,css,sass,less,bootstrap,aws,docker,heroku,vercel,netlify,cloudflare&perline=16" alt="Tech Stack" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=php%2Cjs%2Cts%2Cpy%2Cjava%2Ccpp%2Cc%2Clatex%2Claravel%2Cnestjs%2Cexpress%2Cdjango%2Cfastapi%2Cprisma%2Cmysql%2Credis%2Cangular%2Castro%2Creact%2Cnextjs%2Cgatsby%2Chtml%2Ccss%2Csass%2Cless%2Cbootstrap%2Caws%2Cdocker%2Cheroku%2Cvercel%2Cnetlify%2Ccloudflare&perline=16&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=php%2Cjs%2Cts%2Cpy%2Cjava%2Ccpp%2Cc%2Clatex%2Claravel%2Cnestjs%2Cexpress%2Cdjango%2Cfastapi%2Cprisma%2Cmysql%2Credis%2Cangular%2Castro%2Creact%2Cnextjs%2Cgatsby%2Chtml%2Ccss%2Csass%2Cless%2Cbootstrap%2Caws%2Cdocker%2Cheroku%2Cvercel%2Cnetlify%2Ccloudflare&perline=16&theme=light" />
+    <img src="https://skillicons.dev/icons?i=php%2Cjs%2Cts%2Cpy%2Cjava%2Ccpp%2Cc%2Clatex%2Claravel%2Cnestjs%2Cexpress%2Cdjango%2Cfastapi%2Cprisma%2Cmysql%2Credis%2Cangular%2Castro%2Creact%2Cnextjs%2Cgatsby%2Chtml%2Ccss%2Csass%2Cless%2Cbootstrap%2Caws%2Cdocker%2Cheroku%2Cvercel%2Cnetlify%2Ccloudflare&perline=16" alt="Tech Stack" />
   </picture>
 </p>
 
